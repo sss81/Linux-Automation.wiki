@@ -1,4 +1,4 @@
-Welcome to the Linux-Automation wiki! <br>
+Welcome to the Linux-Automation wiki! <br><br>
 How to create Linux & mac script to automate task ? <br>
 open text editor vim for that type cmd --> vim task_auto.sh <br>
 then type the cmd as you want to automate like --> ping -c 2 192.168.1.1 ; ping -c 2 192.168.1.13  <br>
